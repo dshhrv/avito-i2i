@@ -3,7 +3,7 @@ import zipfile
 from pathlib import Path
 
 def download_data():
-    data_dir = Path(__file__).resolve().parent / "data"
+    data_dir = Path(__file__).resolve().parents[2] / "data"
     data_dir.mkdir(exist_ok=True)
     archive = data_dir / "public_dataset.zip"
     url = "https://disk.yandex.ru/d/YHEYBQ3mEMhQwg"
