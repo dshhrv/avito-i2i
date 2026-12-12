@@ -226,3 +226,4 @@ __marimo__/
 
 data/*
 !data/.gitkeep
+.DS_Store
